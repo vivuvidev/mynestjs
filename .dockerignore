@@ -1,0 +1,11 @@
+node_modules
+dist
+test
+Dockerfile
+.dockerignore
+npm-debug.log
+.git
+.env
+.gitignore
+.prettierrc
+README.md
